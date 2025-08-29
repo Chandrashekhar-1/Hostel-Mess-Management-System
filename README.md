@@ -1,4 +1,4 @@
-# Messo - Mess Management System
+# Mess Management System
 
 ## Overview
 
